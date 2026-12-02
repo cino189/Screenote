@@ -20,7 +20,7 @@ Works natively across **GNOME, KDE Plasma, Sway, Hyprland, and COSMIC** via `xdg
 
 ## Compatibility & Disclaimer
 
-> **Disclaimer:** Screenote has **only been tested on a single Fedora Linux 45 (Workstation Edition) machine** running GNOME on Wayland. While it uses standard `xdg-desktop-portal` and Wayland protocols, other Linux distributions and compositors (KDE Plasma, Sway, Hyprland, COSMIC, etc.) have not been tested.
+> **Disclaimer:** Screenote has **only been tested on a two Fedora Linux 45 (Workstation Edition) machines** one running GNOME and one running KDE, both on Wayland. While it uses standard `xdg-desktop-portal` and Wayland protocols, other Linux distributions and compositors (Sway, Hyprland, COSMIC, etc.) have not been tested.
 
 ### Tested Environment
 
