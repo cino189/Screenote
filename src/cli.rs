@@ -25,6 +25,14 @@ pub struct Cli {
     #[arg(short, long, value_name = "FILE")]
     pub output: Option<PathBuf>,
 
+    /// Install or update the user-local desktop entry and application icon, then exit
+    #[arg(long, conflicts_with = "uninstall_desktop")]
+    pub install_desktop: bool,
+
+    /// Remove the user-local desktop entry and application icon, then exit
+    #[arg(long)]
+    pub uninstall_desktop: bool,
+
     /// Internal background worker mode to serve Wayland clipboard data from stdin
     #[arg(long, hide = true)]
     pub serve_clipboard: bool,

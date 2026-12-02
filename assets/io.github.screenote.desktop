@@ -1,0 +1,19 @@
+[Desktop Entry]
+Version=1.5
+Type=Application
+Name=Screenote
+GenericName=Screenshot & Annotation Tool
+Comment=Capture and annotate screenshots on Wayland
+Exec=screenote %f
+Icon=io.github.screenote
+Terminal=false
+Categories=Graphics;2DGraphics;RasterGraphics;
+Keywords=screenshot;capture;annotate;screen;snip;wayland;
+MimeType=image/png;image/jpeg;image/webp;
+StartupNotify=true
+StartupWMClass=io.github.screenote
+Actions=Fullscreen;
+
+[Desktop Action Fullscreen]
+Name=Capture Full Screen
+Exec=screenote --fullscreen

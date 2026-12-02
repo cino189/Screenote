@@ -1,4 +1,4 @@
-# Screenote
+# <img src="assets/io.github.screenote.svg" alt="Screenote icon" width="36" valign="middle" /> Screenote
 
 A lightweight, native Wayland, desktop-environment-agnostic screenshot and annotation tool written in pure Rust.
 
@@ -41,7 +41,7 @@ Works natively across **GNOME, KDE Plasma, Sway, Hyprland, and COSMIC** via `xdg
 
 ## Install & Run
 
-Screenote is a single self-contained binary (no external assets, schemas, or `-devel` C headers required) and installs directly into `~/.cargo/bin`:
+Screenote is a single self-contained binary (no external assets, schemas, or `-devel` C headers required) and installs directly into `~/.cargo/bin`. On first launch, it automatically registers its desktop entry and icon under `~/.local/share/` so Wayland desktops like GNOME display the Screenote icon in the dock and app grid:
 
 ```bash
 # Install directly from the Git repository
@@ -65,6 +65,10 @@ screenote --fullscreen
 # Annotate an existing image or pipe from stdin
 screenote path/to/image.png
 grim - | screenote -
+
+# Explicitly install/update or remove user-local .desktop launcher & icons
+screenote --install-desktop
+screenote --uninstall-desktop
 ```
 
 ## Keyboard Shortcuts
